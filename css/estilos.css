@@ -1,0 +1,252 @@
+
+/*
+
+1.El orden de definicion es y de forma alfabetica:
+
+1. Etiquetas html
+2. Identificadores
+3. Clases
+
+2. Los atributos tambien se ordenan alfabeticamente.
+
+3. En el body siempre se debe definir un tamaño de fuente.
+
+4. Para agregar un background puedes utilizar  
+background: url(../img/fondo10.jpg) no-repeat center center fixed;
+
+*/
+
+@font-face{
+	font-family: "Montserrat";
+	font-style: normal;
+	font-weight: normal;
+	src: url(../fonts/Montserrat.ttf) format ("truetype");
+}
+
+*
+{
+	border:0;
+	margin:0;
+	padding: 0;
+}
+
+#banner
+{
+	background: #0f5261;
+	height: 240px;
+	width:920px;
+	padding: 40px;
+}
+
+.logo
+{
+     float:left;
+    position: relative;
+	float: left;
+	margin-right: 30px;
+     
+}
+#banner #promo1 h1
+{
+	font-size: 36px;
+	margin-top: 50px;
+	margin-bottom: 30px;
+	position:absolute;
+}
+
+
+body 
+{
+	background-color: #edf5f4;
+	font-family: "Montserrat", Helvetica, Verdana;
+	font-size: 12px;
+	background-size: cover;
+}
+
+#contenedor
+{
+	width: 1000px;
+	height: auto;
+	margin:0 auto;
+}
+
+footer
+{
+	
+	height: 50px;
+	width: 1000px;
+	color: white;
+	text-align: center;
+	font-size: 12px;
+	padding-top: 10px;
+	shape-margin: 15;
+    background: #123b46;
+ 
+}
+
+
+footer a
+{
+	text-decoration: none;
+    float: left;
+       
+}
+
+
+
+.fa:hover 
+{
+  opacity: 0.7;
+}
+
+.fa-twitter
+{
+     margin-left: 40px;
+     margin-top: 10px;
+     color: white;
+}
+
+.fa-facebook
+{
+   
+     margin-left: 480px;
+     margin-top: 10px;
+     color: white;
+     
+}
+
+header
+{
+	height: 145px;
+	width: 1000px;
+}
+
+header h1
+{
+       font-size: 30px;
+       margin: 60px 0 0 40px;
+       position: absolute;
+       color: Black;
+}
+
+nav ul li 
+{
+	display: inline-block;
+	font-size: 16px;
+	float: right;
+	margin-right: 40px;
+	margin-top: 1px;
+	margin-left: 10px;
+}
+
+nav ul li a 
+{
+	text-decoration: none;
+	color: white;
+}
+nav ul li a:hover
+{
+	color: #e58b45;
+	text-shadow: 2px 2px 6px #f4c69e;
+}
+#promo1 a
+{
+	background: #2496a0;
+	width: 200px;
+	height: 40px;
+	font-size: 25px;
+	color: white;
+	text-align: center;
+	text-decoration: none;
+	position: absolute;
+	border-radius: 10px;
+	padding-top: 15px;
+	margin-top: 160px;
+}
+#promo1 a:hover
+{
+	background: #e58b45;
+	width: 200px;
+	height: 40px;
+	font-size: 25px;
+	color: white;
+	text-align: center;
+	text-decoration: none;
+	position: absolute;
+	border-radius: 10px;
+	padding-top: 15px;
+	margin-top: 160px;
+	
+}
+#promo1 a:active
+{
+	background: #e58b45;
+	width: 200px;
+	height: 40px;
+	font-size: 16px;
+	color: white;
+	text-align: center;
+	text-decoration: none;
+	position: absolute;
+	border-radius: 20px;
+	padding-top: 15px;
+	margin-top: 160px;
+}
+#promo1 img
+{
+	position: relative;
+	margin-right: 15px;
+	float: right;
+	height: 250px;
+	width: 400px;
+
+}
+
+
+
+#servicios
+{
+	margin: 20px 0;
+	height: 350px;
+	width: 1000px;
+	background: rgba(255,255,255, 0.82);
+}
+
+#servicio1, #servicio2, #servicio3
+{
+	
+	display: inline-block;
+	vertical-align: top;
+	width: 290px;
+	height: 285px;
+	padding: 20px;
+	text-align: justify;
+}
+#icono1, #icono2, #icono3
+{
+	width: 140px;
+	height: 140px;
+	border-radius: 70px 70px 70px 70px;
+	background: black;
+	margin-bottom: 20px;
+	margin-left: auto;
+	margin-right: auto;
+	box-shadow: 7px 2px 10px #000; 
+}
+#icono1
+{
+		background: url(../img/illustrator.webp) center / cover no-repeat;
+
+}
+#icono2
+{
+		background: url(../img/photoshop.webp) center / contain no-repeat;
+
+}
+#icono3
+{
+		background: url(../img/inteligencia-artificial.webp) center / cover no-repeat;
+
+}
+
+
